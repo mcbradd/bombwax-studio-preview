@@ -1,0 +1,7 @@
+node_modules/
+research/*.png
+research/*.html
+.impeccable/review/
+.impeccable/cache/
+public/assets/concept-rings.png
+public/assets/bombwax-swallows.png
