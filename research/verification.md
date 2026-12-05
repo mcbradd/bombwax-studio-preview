@@ -11,3 +11,11 @@
 
 ## Final local inspection
 Corrected 1440, 390 and 1265 viewport captures show all images loaded. All have no horizontal document overflow. The 390px viewport yields 375px content width due to the browser scrollbar. Full-page JPGs are stored in .impeccable/review. The mock form flow was exercised with test text only.
+
+## Live verification — December 4, 2026
+
+Published https://mcbradd.github.io/bombwax-studio-preview/ . GitHub Pages workflow 47474096485 succeeded for public subtree commit 54a5ad2ca387b746c2df18f2df9b599a1a1936b5. Browser verification at desktop and mobile confirmed loaded artwork, no horizontal overflow, sample close-up, CTA navigation, vibe selection, exact idea text in brief summary, summary focus, and edit return. No browser console errors were reported. noindex,nofollow is present.
+
+HTTP verification returned 200 for index, CSS, JS, logo, ring sample, concept gallery, swallows and both fonts. SHA-256 for all nine live files matched committed source. tools/verify-live.py reproduces this check. This is a public shareable reference URL, not a private page and not the original BombWax domain.
+
+Independent finish review: disposition ship for both scored corrections (mobile artwork containment and SVG FAQ controls). Design documentation completed separately. No claim of measured conversion improvement.
